@@ -67,7 +67,7 @@ set(MPIRUN_EXECUTABLE "mpirun" CACHE STRING "MPI executable (mpirun) for launchi
 set(MPIRUN_NUMPROC_FLAG "-np" CACHE STRING "MPI flag for setting the number of processes")
 set(MPIRUN_EXTRA_FLAGS "--allow-run-as-root" CACHE STRING "Extra flags to be passed to the MPI executable")
 option(BUILD_MGMN_WITH_OPENMPI "Enable OpenMPI backend for the MGMN mode examples" ON)
-option(BUILD_MGMN_WITH_NCCL    "Enable NCCL backend for the MGMN mode examples" ON)
+option(BUILD_MGMN_WITH_NCCL    "Enable NCCL backend for the MGMN mode examples" OFF)
 
 set(OPENMPI_PATH "$ENV{OPENMPI_PATH}" CACHE STRING "Path to the root OpenMPI directory")
 set(NCCL_PATH "$ENV{NCCL_PATH}" CACHE STRING "Path to the root NCCL directory")
